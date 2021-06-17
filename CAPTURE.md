@@ -1,4 +1,3 @@
-# CAPTURE
 
 This page describes the Akurateco Android SDK CAPTURE Adapter.
 
