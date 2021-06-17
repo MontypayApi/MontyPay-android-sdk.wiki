@@ -63,4 +63,4 @@ fun execute(
 | ``AkuratecoCaptureResult.Success``  | success result.  |
 | ``AkuratecoCaptureResult.Decline``  | result with the decline reason.  |
 
-Go to CREDITVOID
+[Go to CREDITVOID](https://github.com/MontypayApi/MontyPay-android-sdk/wiki/CREDITVOID)
