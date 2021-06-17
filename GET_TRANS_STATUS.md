@@ -1,14 +1,16 @@
-GET_TRANS_STATUS
-Basil Miller edited this page on Feb 1 · 4 revisions
-This page describes the Akurateco Android SDK GET_TRANS_STATUS Adapter.
+This page describes MontyPay Android SDK GET_TRANS_STATUS Adapter.
 
-Overview
+# Overview
+
 Gets order status from Payment Platform.
 
+![](https://user-images.githubusercontent.com/85153851/122381273-6785ad00-cf71-11eb-8354-bbe1566734b5.gif)
 
+# GET_TRANS_STATUS
 
-GET_TRANS_STATUS
-The GET_TRANS_STATUS Adapter operation method based on the cardholder data:
+1. The GET_TRANS_STATUS Adapter operation method based on the cardholder data:
+
+```
 /**
  * @param transactionId transaction ID in the Payment Platform. UUID format value.
  * @param payerEmail customer’s email. String up to 256 characters.
@@ -25,7 +27,12 @@ fun execute(
     @NonNull
     callback: AkuratecoGetTransactionStatusCallback
 )
-The GET_TRANS_STATUS Adapter operation method based on the hash data:
+
+```
+
+2. The GET_TRANS_STATUS Adapter operation method based on the hash data:
+
+```
 /**
  * @param transactionId transaction ID in the Payment Platform. UUID format value.
  * @param hash special signature to validate your request to payment platform.
@@ -39,7 +46,13 @@ fun execute(
     @NonNull
     callback: AkuratecoGetTransactionStatusCallback
 )
-The AkuratecoGetTransactionStatusCallback results:
-Result	Description
-AkuratecoGetTransactionStatusResult.Success	success result.
-Go to GET_TRANS_DETAILS
+
+```
+
+The `AkuratecoGetTransactionStatusCallback` results:
+
+|Result|	Description|
+|--------------|-----------|
+|`AkuratecoGetTransactionStatusResult.Success`|	success result.|
+
+[Go to GET_TRANS_DETIALS](https://github.com/MontypayApi/MontyPay-android-sdk/wiki/GET_TRANS_DETAILS)
