@@ -1,4 +1,4 @@
-# Introduction
+
 ## 1. Merchant registration
 Before you get an account to access Payment Platform, you must provide the following data to the Payment Platform administrator.
 | Data | Description |
