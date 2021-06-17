@@ -2,10 +2,10 @@ Welcome to theMontyPay-Android-SDK Wiki
 
 The Wiki consists of sections:
 
-* Introduction
-* Setup
-* Adapters
-* Models
+* [Introduction](https://github.com/MontypayApi/MontyPay-android-sdk/wiki/Introduction)
+* [Setup](https://github.com/MontypayApi/MontyPay-android-sdk/wiki/Setup)
+* [Adapters](https://github.com/MontypayApi/MontyPay-android-sdk/wiki/Adapters)
+* [Models](https://github.com/MontypayApi/MontyPay-android-sdk/wiki/Models)
 
 > Please, read , [MontyPay Android SDK Homepage](https://github.com/MontypayApi/MontyPay-android-sdk)before reading the Wiki.
 
