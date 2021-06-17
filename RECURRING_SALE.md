@@ -1,5 +1,3 @@
-# RECURRING_SALE
-
 This page describes MontyPay Android SDK RECURRING_SALE Adapter.
 
 # Overview
@@ -70,4 +68,18 @@ Response from Payment Platform is the same as by SALE command, except for the va
 |AkuratecoSaleResult.Recurring|	result with the recurring parameters.|
 |AkuratecoSaleResult.Secure3D|	result with the redirect parameters.|
 
-Go to SALE
+[Go to SALE](https://github.com/MontypayApi/MontyPay-android-sdk/wiki/SALE)
+
+![](https://user-images.githubusercontent.com/85153851/122368628-2b991a80-cf66-11eb-96d2-e7123e7507ee.png)
+
+Website: [https://www.montypay.com](https://www.montypay.com)
+
+Phone: +961-1-748847
+
+Email: support@montypay.com
+
+Address: MontyPay - Swizerland 
+
+
+
+© 2021 MontyPay. All rights reserved.
