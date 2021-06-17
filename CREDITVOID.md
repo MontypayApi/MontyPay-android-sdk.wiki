@@ -67,3 +67,13 @@ fun execute(
 
 
 [Go to GET_TRANS_STATUS](https://github.com/MontypayApi/MontyPay-android-sdk/wiki/GET_TRANS_STATUS)
+
+![](https://user-images.githubusercontent.com/85153851/122368628-2b991a80-cf66-11eb-96d2-e7123e7507ee.png)
+
+Website: https://montypay.com
+
+Phone: +961-1-748847
+
+Email: support@montypay.com
+
+Address: MontyPay - Swizerland
