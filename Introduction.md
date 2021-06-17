@@ -39,3 +39,31 @@ When you make request to Payment Platform, you need to specify action, that need
 | GET_TRANS_STATUS | Gets status of the transaction in Payment Platform  |
 | GET_TRANS_DETAILS  | Gets details of the order from Payment platform  |
 | RECURRING_SALE | Creates SALE or AUTH transaction using previously used cardholder data  |
+
+# 4. List of possible transaction results and statuses
+
+Result – value that system returns on request. Possible results are:
+
+| Result | Description |
+| ------------- | ------------- |
+|SUCCESS|	Action was successfully completed in Payment Platform|
+|DECLINED|	Result of unsuccessful action in Payment Platform|
+|REDIRECT|	Additional action required from requester (Redirect to 3ds)|
+|ACCEPTED|	Action was accepted by Payment Platform, but will be completed later|
+|ERROR|	Request has errors and was not validated by Payment Platform|
+
+Status – actual status of transaction in Payment Platform. Possible statuses are:
+
+| Status| Description |
+| ------------- | ------------- |
+|3DS|	The transaction awaits 3D-Secure validation
+|REDIRECT|	The transaction is redirected
+|PENDING|	The transaction awaits CAPTURE|
+|SETTLED|	Successful transaction|
+|REVERSAL|	Transaction for which reversal was made|
+|REFUND|	Transaction for which refund was made|
+|CHARGEBACK|	Transaction for which chargeback was made|
+|DECLINED|	Not successful transaction|
+
+[Go to Setup](https://github.com/MontypayApi/MontyPay-android-sdk/wiki/Setup)
+
