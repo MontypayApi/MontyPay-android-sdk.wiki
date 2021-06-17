@@ -9,11 +9,11 @@ CREDITVOID request is used to complete both REFUND and REVERSAL transactions:
 
 * REFUND transaction is used to return funds to card account, previously submitted by SALE or CAPTURE transactions.
 
-
+![](https://user-images.githubusercontent.com/85153851/122379268-605d9f80-cf6f-11eb-998f-58bdab807ca0.gif)
 
 # CREDITVOID
 
-The CREDITVOID Adapter operation method based on the cardholder data:
+1. The CREDITVOID Adapter operation method based on the cardholder data:
 
 ```
 /**
