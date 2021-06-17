@@ -26,4 +26,4 @@ This is the list of all possible Akurateco Android SDK Adapters:
 |AkuratecoSDK.Adapter.GET_TRANS_DETAILS|	Gets details of the order from Payment platform|
 |AkuratecoSDK.Adapter.RECURRING_SALE|	Creates SALE or AUTH transaction using previously used cardholder data|
 
-Go to Models
+[Go to Models](https://github.com/MontypayApi/MontyPay-android-sdk/wiki/Models)
