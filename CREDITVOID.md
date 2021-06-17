@@ -63,7 +63,7 @@ fun execute(
 
 |Result|	Description|
 |---------|----------|
-|AkuratecoCreditvoidResult.Success|	success result.|
+|`AkuratecoCreditvoidResult.Success`|	success result.|
 
 
 [Go to GET_TRANS_STATUS](https://github.com/MontypayApi/MontyPay-android-sdk/wiki/GET_TRANS_STATUS)
