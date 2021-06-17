@@ -58,4 +58,4 @@ One more thing
 
 3. To use the testing environment, please use test cards.
 
-Go to Adapters
+[Go to Adapters](https://github.com/MontypayApi/MontyPay-android-sdk/wiki/Adapters)
