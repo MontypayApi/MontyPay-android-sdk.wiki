@@ -59,7 +59,7 @@ fun execute(
 
 Response from Payment Platform is the same as by SALE command, except for the value of the difference parameter "action=RECURRING_SALE".
 
-3. The AkuratecoSaleCallback results:
+3. The `AkuratecoSaleCallback` results:
 
 |Result|	Description|
 |------------|------------|
