@@ -54,3 +54,17 @@ If your account supports 3D-Secure, transaction result will be sent to your Noti
 |`AkuratecoSaleResult.Secure3D`|	result with the redirect parameters.|
 
 [Go to CAPTURE](https://github.com/MontypayApi/MontyPay-android-sdk/wiki/CAPTURE)
+
+![](https://user-images.githubusercontent.com/85153851/122368628-2b991a80-cf66-11eb-96d2-e7123e7507ee.png)
+
+Website: [https://www.montypay.com](https://www.montypay.com)
+
+Phone: +961-1-748847
+
+Email: support@montypay.com
+
+Address: MontyPay - Swizerland 
+
+
+
+© 2021 MontyPay. All rights reserved.
