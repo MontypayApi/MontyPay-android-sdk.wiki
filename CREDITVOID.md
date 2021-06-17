@@ -1,16 +1,21 @@
-CREDITVOID
-Basil Miller edited this page on Feb 1 · 4 revisions
+
 This page describes the Akurateco Android SDK CREDITVOID Adapter.
 
-Overview
+# Overview
+
 CREDITVOID request is used to complete both REFUND and REVERSAL transactions:
 
-REVERSAL transaction is used to cancel hold from funds on card account, previously authorized by AUTH transaction.
-REFUND transaction is used to return funds to card account, previously submitted by SALE or CAPTURE transactions.
+* REVERSAL transaction is used to cancel hold from funds on card account, previously authorized by AUTH transaction.
+
+* REFUND transaction is used to return funds to card account, previously submitted by SALE or CAPTURE transactions.
 
 
-CREDITVOID
+
+# CREDITVOID
+
 The CREDITVOID Adapter operation method based on the cardholder data:
+
+```
 /**
  * @param transactionId transaction ID in the Payment Platform. UUID format value.
  * @param payerEmail customer’s email. String up to 256 characters.
@@ -30,7 +35,11 @@ fun execute(
     @NonNull
     callback: AkuratecoCreditvoidCallback
 )
-The CREDITVOID Adapter operation method based on the hash data:
+```
+
+2. The CREDITVOID Adapter operation method based on the hash data:
+
+```
 /**
  * @param transactionId transaction ID in the Payment Platform. UUID format value.
  * @param hash special signature to validate your request to payment platform.
@@ -47,7 +56,14 @@ fun execute(
     @NonNull
     callback: AkuratecoCreditvoidCallback
 )
-The AkuratecoCreditvoidCallback results:
-Result	Description
-AkuratecoCreditvoidResult.Success	success result.
-Go to GET_TRANS_STATUS
+
+```
+
+3. The `AkuratecoCreditvoidCallback` results:
+
+|Result|	Description|
+|---------|----------|
+|AkuratecoCreditvoidResult.Success|	success result.|
+
+
+[Go to GET_TRANS_STATUS](https://github.com/MontypayApi/MontyPay-android-sdk/wiki/GET_TRANS_STATUS)
