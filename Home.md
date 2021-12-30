@@ -9,7 +9,7 @@ The Wiki consists of sections:
 
 > Please, read , [MontyPay Android SDK Homepage](https://github.com/MontypayApi/MontyPay-android-sdk)before reading the Wiki.
 
-![](https://user-images.githubusercontent.com/85153851/122368628-2b991a80-cf66-11eb-96d2-e7123e7507ee.png)
+
 
 Website: [https://www.montypay.com](https://www.montypay.com)
 
