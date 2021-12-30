@@ -7,7 +7,7 @@ The Wiki consists of sections:
 * [Adapters](https://github.com/MontypayApi/MontyPay-android-sdk/wiki/Adapters)
 * [Models](https://github.com/MontypayApi/MontyPay-android-sdk/wiki/Models)
 
-Please, read , [MontyPay Android SDK Homepage](https://github.com/MontypayApi/MontyPay-android-sdk)before reading the Wiki.
+Please, read , [MontyPay Android SDK Homepage](https://github.com/MontypayApi/MontyPay-android-sdk) before reading the Wiki.
 
 
 
